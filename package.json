@@ -1,0 +1,30 @@
+{
+  "name": "careerpath360-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-grade all-in-one Student Career Platform",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm --prefix backend run start:dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:analytics": "cd analytics-service && uvicorn main:app --reload --port 8000",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "prisma:generate": "npm --prefix backend run prisma:generate",
+    "prisma:seed": "npm --prefix backend run prisma:seed",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": [
+    "career",
+    "lms",
+    "jobs",
+    "entrepreneurship",
+    "analytics"
+  ],
+  "author": "CareerPath360 Engineering Team",
+  "license": "ISC"
+}
